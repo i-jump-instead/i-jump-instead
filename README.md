@@ -2,7 +2,7 @@
 
 I Jump Instead (IJI) is a mini-trampoline rebounding fitness business from identical twins Sally and Stephie, who rebound daily in their 40s and coach a rebounding community. A small team of Grok Bot assistants helps us run the business day to day. Built and run by Jason Kobayashi with Sally and Stephie.
 
-**Crocky**, our Chief of Staff, keeps the team coordinated:
+Our **Chief of Staff** bot keeps the team coordinated:
 
 - **Growth Manager** — search, competitor, and community insights, plus X posts after a human OK
 - **Video Production Manager** — video editing and visual QA
